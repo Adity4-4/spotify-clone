@@ -10,16 +10,16 @@ let masterSongName = document.getElementById('masterSongName');
 let songItems = Array.from(document.getElementsByClassName('songItem'));
 
 let songs = [
-    {songName: "Warriyo - Mortals [NCS Release]", filePath: "songs/1.mp3", coverPath: "covers/1.jpg"},
-    {songName: "Cielo - Huma-Huma", filePath: "songs/2.mp3", coverPath: "covers/2.jpg"},
-    {songName: "DEAF KEV - Invincible [NCS Release]-320k", filePath: "songs/3.mp3", coverPath: "covers/3.jpg"},
-    {songName: "Different Heaven & EH!DE - My Heart [NCS Release]", filePath: "songs/4.mp3", coverPath: "covers/4.jpg"},
-    {songName: "DEAF KEV - Invincible | Glitch Hop | NCS ", filePath: "songs/5.mp3", coverPath: "covers/5.jpg"},
-    {songName: "Elektronomia - Sky High | Progressive House |", filePath: "songs/2.mp3", coverPath: "covers/6.jpg"},
-    {songName: "Disfigure - Blank | Melodic Dubstep", filePath: "songs/2.mp3", coverPath: "covers/7.jpg"},
-    {songName: "Lost Sky - Fearless pt.II  ", filePath: "songs/2.mp3", coverPath: "covers/8.jpg"},
-    {songName: "Spektrem - Shine | Progressive House", filePath: "songs/2.mp3", coverPath: "covers/9.jpg"},
-    {songName: "Unknown Brain - Superhero  ", filePath: "songs/4.mp3", coverPath: "covers/10.jpg"},
+    {songName: "DIVINE - Triple OG | Prod. by Phenom |", filePath: "songs/1.mp3", coverPath: "covers/1.jpg"},
+    {songName: "MANIAC YO YO HONEY SINGH | ESHA GUPTA | GLORY |", filePath: "songs/2.mp3", coverPath: "covers/2.jpg"},
+    {songName: "Guru Randhawa - SIRRA", filePath: "songs/3.mp3", coverPath: "covers/3.jpg"},
+    {songName: "Finding Her (Jana Mere Sawalon Ka Manzar Tu) : Kushagra |", filePath: "songs/4.mp3", coverPath: "covers/4.jpg"},
+    {songName: "Thodi Si Daaru (Official Music Video) | AP Dhillon ", filePath: "songs/5.mp3", coverPath: "covers/5.jpg"},
+    {songName: "Guru Randhawa - QATAL", filePath: "songs/2.mp3", coverPath: "covers/6.jpg"},
+    {songName: "Tauba Tauba | Bad Newz |", filePath: "songs/2.mp3", coverPath: "covers/7.jpg"},
+    {songName: "Kratex, Shreyas - Taambdi Chaamdi  ", filePath: "songs/2.mp3", coverPath: "covers/8.jpg"},
+    {songName: "RAFTAAR X BADSHAH - BAAWE | HARD DRIVE Vol.2", filePath: "songs/2.mp3", coverPath: "covers/9.jpg"},
+    {songName: "KR$NA - Vibrate Ft. Badshah | Prod. Phenom |", filePath: "songs/4.mp3", coverPath: "covers/10.jpg"},
 ]
 
 songItems.forEach((element, i)=>{ 
